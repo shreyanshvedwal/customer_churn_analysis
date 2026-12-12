@@ -82,7 +82,7 @@ The notebook includes:
 
 | File | Description |
 |---|---|
-| `customer_churn_analysis.ipynb` | Complete Python analysis notebook |
+| `customer_churn_analysis_mywork.ipynb` | Complete Python analysis notebook |
 | `customer_churn_data_raw.xlsx` | Raw customer data |
 | `exported_churn_data.csv` | Processed churn dataset |
 
@@ -90,7 +90,7 @@ The notebook includes:
 
 1. Clone this repository.
 2. Install the required Python libraries.
-3. Open `customer_churn_analysis.ipynb` in Jupyter Notebook.
+3. Open `customer_churn_analysis_mywork.ipynb` in Jupyter Notebook.
 4. Run the notebook cells sequentially.
 
 
