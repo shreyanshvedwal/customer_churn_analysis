@@ -94,12 +94,6 @@ The notebook includes:
 4. Run the notebook cells sequentially.
 
 
-## Credits & Contributions
-
-**Original Project Reference:** karan97585
-
-**Original Repository:** https://github.com/karan97585/customer-churn-analysis
-
 ### Learning & Contributions
 - Studying the complete project workflow.
 - Understanding data cleaning and analysis.
