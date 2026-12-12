@@ -93,6 +93,20 @@ The notebook includes:
 3. Open `customer_churn_analysis.ipynb` in Jupyter Notebook.
 4. Run the notebook cells sequentially.
 
+
+## Credits & Contributions
+
+**Original Project Reference:** karan97585
+
+**Original Repository:** https://github.com/karan97585/customer-churn-analysis
+
+### Learning & Contributions
+- Studying the complete project workflow.
+- Understanding data cleaning and analysis.
+- Exploring customer churn patterns.
+- Planning additional analysis and business insights.
+
+
 ## 🎯 Objective
 
 The objective of this project is to use data analytics techniques to understand customer churn patterns and generate business insights that can support customer retention analysis.
